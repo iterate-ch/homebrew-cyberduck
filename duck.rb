@@ -2,7 +2,7 @@ class Duck < Formula
   desc "Command-line interface for Cyberduck (a multi-protocol file transfer tool)"
   homepage "https://duck.sh/"
   url "https://dist.duck.sh/nightly/duck-9.7.0.46872.tar.gz"
-  sha256 "844a39559af92af253642f513b88af25783ba3be65e6ec334f7b560cbb306cf7"
+  sha256 "872909a6d5bd6a648008f1c63062f38eefeda90fd1fa88571a4729996040bb39"
   license "GPL-3.0-only"
 
   depends_on "openjdk@21"
