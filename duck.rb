@@ -1,8 +1,8 @@
 class Duck < Formula
   desc "Command-line interface for Cyberduck (a multi-protocol file transfer tool)"
   homepage "https://duck.sh/"
-  url "https://dist.duck.sh/nightly/duck-9.7.0.47138.tar.gz"
-  sha256 "b6357eb4b175e96de08a722cf31cf959a1db868d9eee233a9ca70a920f91668a"
+  url "https://dist.duck.sh/nightly/duck-9.7.0.47146.tar.gz"
+  sha256 "8ff4c4fb9d7187e9d2b4184f3f3b112829b8370cee7a8647939960d6d3912062"
   license "GPL-3.0-only"
 
   depends_on "openjdk@25"
@@ -16,7 +16,7 @@ class Duck < Formula
   end
 
   test do
-    unless "Cyberduck 9.7.0 (47138)\n".eql? %x(`#{bin}/duck -version`)
+    unless "Cyberduck 9.7.0 (47146)\n".eql? %x(`#{bin}/duck -version`)
       raise "Version mismatch"
     end
     filename = (testpath/"test")
